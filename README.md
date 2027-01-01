@@ -33,6 +33,19 @@ Sem conta. Sem trackers. **Os ficheiros não saem do teu dispositivo.**
 
 ---
 
+## How it works / Como funciona
+
+```mermaid
+flowchart LR
+  U[You / Tu] --> B[Browser]
+  B --> T[Everyday Tools]
+  T --> L[Local processing<br/>Processamento local]
+  L --> R[Result / Resultado]
+  L -. no upload / sem envio .-x S[(Server)]
+```
+
+---
+
 ## Also shipping / Também
 
 | Repo | One-liner |
