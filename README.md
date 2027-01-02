@@ -37,11 +37,22 @@ Sem conta. Sem trackers. **Os ficheiros não saem do teu dispositivo.**
 
 ```mermaid
 flowchart LR
+  accTitle: How Everyday Tools works
+  accDescr: You open a tool in the browser, files are processed locally and the result comes back; nothing is uploaded to a server.
   U[You / Tu] --> B[Browser]
   B --> T[Everyday Tools]
   T --> L[Local processing<br/>Processamento local]
   L --> R[Result / Resultado]
   L -. no upload / sem envio .-x S[(Server)]
+
+  classDef user fill:#0ea5e9,stroke:#0369a1,color:#fff
+  classDef app fill:#8b5cf6,stroke:#6d28d9,color:#fff
+  classDef ok fill:#22c55e,stroke:#15803d,color:#fff
+  classDef off fill:#e5e7eb,stroke:#9ca3af,color:#374151,stroke-dasharray:4 3
+  class U,B user
+  class T,L app
+  class R ok
+  class S off
 ```
 
 ---
